@@ -1,0 +1,7 @@
+
+# Real values stay on your machine
+*.tfvars
+*.tfvars.json
+.terraform/
+*.tfstate
+*.tfstate.*
